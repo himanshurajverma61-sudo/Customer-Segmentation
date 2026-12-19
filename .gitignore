@@ -1,0 +1,44 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Secrets and environment configs
+.env
+.env.*
+*.env
+credentials.json
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.ipynb_checkpoints/
+
+# Raw datasets & archives
+data/
+*.zip
+*.tar.gz
+*.xlsx
+*.xls
+
+# Customer-level data / sensitive exports
+*customer*.csv
+*rfm*.csv
+
+# Outputs: ignore everything except portfolio artifacts
+outputs/*
+!outputs/*.png
+!outputs/segment_summary.csv
+
+# OS
+.DS_Store
+Thumbs.db
+

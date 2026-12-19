@@ -1,0 +1,5 @@
+cluster,name,n_customers,share_pct,total_revenue,revenue_share_pct,median_recency_days,median_frequency,median_monetary
+0,"dormant, high-value",1302,30.0,1972013.78,22.1,71.0,67.0,1079.37
+1,"active, high-value",841,19.4,6043146.87,67.8,9.0,195.0,3285.31
+2,"active, low-value",818,18.9,487564.06,5.5,17.0,32.0,471.64
+3,"dormant, low-value",1377,31.7,408683.19,4.6,184.0,12.0,241.62
